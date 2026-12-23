@@ -14,9 +14,19 @@ Evenfall is a voice-first evening journal for iPhone. The idea is simple. Say wh
 
 **Tomorrow**, the library book is on your list if you confirmed it. Lunch with Sam is there if you chose to look forward to it. Running stays a passing thought.
 
-## Where things stand
+## Try the preview
 
-Evenfall is in early development. The story above describes the experience we’re working toward. There’s no app to install yet. The [implementation plan](https://github.com/odonckers/evenfall/issues/1) starts with a native SwiftUI prototype and a month of trying it out.
+The current build lets you step through three evening prompts, skip ahead and close the day. It doesn’t record audio, save entries or schedule reminders. Voice capture and the morning handoff are on the [roadmap](https://github.com/odonckers/evenfall/issues/1).
+
+You’ll need a Mac with Xcode 26 or later and an iPhone simulator running iOS 26 or later.
+
+```sh
+git clone https://github.com/odonckers/evenfall.git
+cd evenfall
+open Evenfall.xcodeproj
+```
+
+Select the **Evenfall** scheme, choose an iPhone simulator and press **⌘R**. No signing team, API keys or project generator are needed for the simulator.
 
 ## Design commitments
 
@@ -28,3 +38,7 @@ Evenfall is in early development. The story above describes the experience we’
 ## Get involved
 
 A good first contribution is a made-up reflection that’s easy to misread. What should Evenfall suggest? What should it leave alone? See [Contributing](CONTRIBUTING.md) for how to share a test case, report a bug or propose a change.
+
+## License
+
+Evenfall is free software licensed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`).

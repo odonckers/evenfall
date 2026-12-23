@@ -1,0 +1,491 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		31EFE1166EEF38A3323A7686 /* ReflectionStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F1104AC68D9C306EBF51375 /* ReflectionStep.swift */; };
+		55CDC9F728CEEE0F2F67F87C /* ReflectionStepTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A65BA8E07385D846C357B085 /* ReflectionStepTests.swift */; };
+		64AE49360BBBD37A2B105EE2 /* ReflectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E8CCB26FB3751FBB9463161 /* ReflectionView.swift */; };
+		6937430D916FB5E4443CAB88 /* ReflectionUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CFDD74C7D4C2AD319F6B00B /* ReflectionUITests.swift */; };
+		97241125F0B2BCEBCB26C7D8 /* EvenfallApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4B530810E970FDA927A8E97 /* EvenfallApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0C9637F1C03A91F24EC3DBF9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 48A7992027DFE52C88EB9D42 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4291A758BA238E4A4C54B10E;
+			remoteInfo = Evenfall;
+		};
+		82CCEB5B19D17C1C8BC784AF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 48A7992027DFE52C88EB9D42 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4291A758BA238E4A4C54B10E;
+			remoteInfo = Evenfall;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0E8CCB26FB3751FBB9463161 /* ReflectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReflectionView.swift; sourceTree = "<group>"; };
+		0F1104AC68D9C306EBF51375 /* ReflectionStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReflectionStep.swift; sourceTree = "<group>"; };
+		32DCC591E4385531EDC4ACE4 /* EvenfallTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = EvenfallTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		351518847E557CEEEF9C6098 /* Evenfall.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Evenfall.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6CFDD74C7D4C2AD319F6B00B /* ReflectionUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReflectionUITests.swift; sourceTree = "<group>"; };
+		7B1FF5F88C7B13AF349A8761 /* EvenfallUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = EvenfallUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A65BA8E07385D846C357B085 /* ReflectionStepTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReflectionStepTests.swift; sourceTree = "<group>"; };
+		B4B530810E970FDA927A8E97 /* EvenfallApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvenfallApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		5ADF86EC29C6A58D575860AC /* EvenfallTests */ = {
+			isa = PBXGroup;
+			children = (
+				A65BA8E07385D846C357B085 /* ReflectionStepTests.swift */,
+			);
+			path = EvenfallTests;
+			sourceTree = "<group>";
+		};
+		86A63106EF2A97D98F452EB7 /* Evenfall */ = {
+			isa = PBXGroup;
+			children = (
+				B4B530810E970FDA927A8E97 /* EvenfallApp.swift */,
+				0F1104AC68D9C306EBF51375 /* ReflectionStep.swift */,
+				0E8CCB26FB3751FBB9463161 /* ReflectionView.swift */,
+			);
+			path = Evenfall;
+			sourceTree = "<group>";
+		};
+		9E0732F7CAEF463D97AF4E8D = {
+			isa = PBXGroup;
+			children = (
+				86A63106EF2A97D98F452EB7 /* Evenfall */,
+				5ADF86EC29C6A58D575860AC /* EvenfallTests */,
+				A267C469A321212B60277824 /* EvenfallUITests */,
+				FE3B48A129132C1DFF6F6039 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A267C469A321212B60277824 /* EvenfallUITests */ = {
+			isa = PBXGroup;
+			children = (
+				6CFDD74C7D4C2AD319F6B00B /* ReflectionUITests.swift */,
+			);
+			path = EvenfallUITests;
+			sourceTree = "<group>";
+		};
+		FE3B48A129132C1DFF6F6039 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				351518847E557CEEEF9C6098 /* Evenfall.app */,
+				32DCC591E4385531EDC4ACE4 /* EvenfallTests.xctest */,
+				7B1FF5F88C7B13AF349A8761 /* EvenfallUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1D58130A14E235B87BCCDE2B /* EvenfallTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B8C827130D9D9D78396839D4 /* Build configuration list for PBXNativeTarget "EvenfallTests" */;
+			buildPhases = (
+				463F1B470390ACCFE5ECC452 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7F8C824C83458A2175E05425 /* PBXTargetDependency */,
+			);
+			name = EvenfallTests;
+			packageProductDependencies = (
+			);
+			productName = EvenfallTests;
+			productReference = 32DCC591E4385531EDC4ACE4 /* EvenfallTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		350CAB9E801C14784FC79796 /* EvenfallUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FB52DAFEA96D2A66AE9EE9C4 /* Build configuration list for PBXNativeTarget "EvenfallUITests" */;
+			buildPhases = (
+				43F2319AD62C1CE7924E0431 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				05A512C117007A69E5436643 /* PBXTargetDependency */,
+			);
+			name = EvenfallUITests;
+			packageProductDependencies = (
+			);
+			productName = EvenfallUITests;
+			productReference = 7B1FF5F88C7B13AF349A8761 /* EvenfallUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		4291A758BA238E4A4C54B10E /* Evenfall */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D092C0AC7574EA0A330A17A3 /* Build configuration list for PBXNativeTarget "Evenfall" */;
+			buildPhases = (
+				E0847ABF64CF7F088FAD896D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Evenfall;
+			packageProductDependencies = (
+			);
+			productName = Evenfall;
+			productReference = 351518847E557CEEEF9C6098 /* Evenfall.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		48A7992027DFE52C88EB9D42 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					350CAB9E801C14784FC79796 = {
+						TestTargetID = 4291A758BA238E4A4C54B10E;
+					};
+				};
+			};
+			buildConfigurationList = D5090FCBA835DD6F94AD1C2C /* Build configuration list for PBXProject "Evenfall" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9E0732F7CAEF463D97AF4E8D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FE3B48A129132C1DFF6F6039 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4291A758BA238E4A4C54B10E /* Evenfall */,
+				1D58130A14E235B87BCCDE2B /* EvenfallTests */,
+				350CAB9E801C14784FC79796 /* EvenfallUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		43F2319AD62C1CE7924E0431 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6937430D916FB5E4443CAB88 /* ReflectionUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		463F1B470390ACCFE5ECC452 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55CDC9F728CEEE0F2F67F87C /* ReflectionStepTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0847ABF64CF7F088FAD896D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				97241125F0B2BCEBCB26C7D8 /* EvenfallApp.swift in Sources */,
+				31EFE1166EEF38A3323A7686 /* ReflectionStep.swift in Sources */,
+				64AE49360BBBD37A2B105EE2 /* ReflectionView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		05A512C117007A69E5436643 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4291A758BA238E4A4C54B10E /* Evenfall */;
+			targetProxy = 82CCEB5B19D17C1C8BC784AF /* PBXContainerItemProxy */;
+		};
+		7F8C824C83458A2175E05425 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4291A758BA238E4A4C54B10E /* Evenfall */;
+			targetProxy = 0C9637F1C03A91F24EC3DBF9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2D6BD58C0EF95256BD94A949 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.odonckers.EvenfallTests;
+				SDKROOT = iphoneos;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Evenfall.app/Evenfall";
+			};
+			name = Release;
+		};
+		2DDBF7FB3BAA3053D9181563 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.odonckers.Evenfall;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		581B2DE5D9BBB4E2B319B4AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		6B0D7436DC9408E6D869CF97 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9974B191F5B136225D1F5B72 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.odonckers.EvenfallTests;
+				SDKROOT = iphoneos;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Evenfall.app/Evenfall";
+			};
+			name = Debug;
+		};
+		C8E4197CC4A19DCF3DA495FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.odonckers.Evenfall;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+		F0FD27132094AEBE594A607B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.odonckers.EvenfallUITests;
+				SDKROOT = iphoneos;
+				TEST_TARGET_NAME = Evenfall;
+			};
+			name = Release;
+		};
+		F8ACEC9820478A0988B560E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.odonckers.EvenfallUITests;
+				SDKROOT = iphoneos;
+				TEST_TARGET_NAME = Evenfall;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B8C827130D9D9D78396839D4 /* Build configuration list for PBXNativeTarget "EvenfallTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9974B191F5B136225D1F5B72 /* Debug */,
+				2D6BD58C0EF95256BD94A949 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D092C0AC7574EA0A330A17A3 /* Build configuration list for PBXNativeTarget "Evenfall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2DDBF7FB3BAA3053D9181563 /* Debug */,
+				C8E4197CC4A19DCF3DA495FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D5090FCBA835DD6F94AD1C2C /* Build configuration list for PBXProject "Evenfall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6B0D7436DC9408E6D869CF97 /* Debug */,
+				581B2DE5D9BBB4E2B319B4AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FB52DAFEA96D2A66AE9EE9C4 /* Build configuration list for PBXNativeTarget "EvenfallUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F8ACEC9820478A0988B560E1 /* Debug */,
+				F0FD27132094AEBE594A607B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 48A7992027DFE52C88EB9D42 /* Project object */;
+}

@@ -23,9 +23,27 @@ For a bug, include the steps, expected and actual results, and the commit you te
 4. Review `git diff` and run `git diff --check`. Commit the files you intended to change and push your branch to your fork.
 5. Open a pull request against `odonckers/evenfall:main`. Link the issue or milestone, explain what changes for the person using the app, and describe what you tested and what you couldn’t verify.
 
+## Build and test
+
+Follow the [preview setup](README.md#try-the-preview) using your fork. The Xcode project and shared scheme are checked in. Keep local signing changes and Xcode user settings out of your PR.
+
+Press **⌘U** in Xcode to run both the Swift Testing unit tests and the XCTest UI tests. To run the same suites from the repository root, use an installed simulator.
+
+```sh
+xcodebuild test -project Evenfall.xcodeproj -scheme Evenfall \
+  -destination 'platform=iOS Simulator,name=iPhone 17,OS=latest' \
+  -parallel-testing-enabled NO
+```
+
+If that device is unavailable, list destinations with `xcodebuild -project Evenfall.xcodeproj -scheme Evenfall -showdestinations` and substitute a listed iPhone name and OS version. For documentation-only changes, check the rendered Markdown and links.
+
 ## Review a change
 
 - Can someone skip the prompt, decline permission or correct a suggestion?
 - Does anything new leave the device, appear on the lock screen or remain after deletion?
 - For UI changes, try VoiceOver, large Dynamic Type and Reduce Motion. Include screenshots with fictional content when they help explain the change.
 - For speech and model changes, distinguish simulated results from physical-device tests. Record the locale and whether assets were already installed when testing offline.
+
+## License
+
+Contributions are made under the same [GPL-3.0-only license](LICENSE) as Evenfall. Only submit work you have the right to contribute under those terms.
